@@ -1,0 +1,15 @@
+{
+  "name": "3days",
+  "built_at": "2026-12-05 20:46:33 +0800",
+  "source": "https://epg.136605.xyz/3days.xml.gz",
+  "channels": 610,
+  "renamed": 610,
+  "programmes_kept": 37784,
+  "programmes_dropped": 2270,
+  "ad_titles": 1237,
+  "tiny_slots": 1033,
+  "bad_refs": 0,
+  "elapsed_sec": 0.31,
+  "sha256": "94bff818a4fbb71be5984f8067baa5d997c4018f7aec75193d365e22184f900a",
+  "gz_bytes": 456238
+}
