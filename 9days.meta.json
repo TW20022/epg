@@ -1,0 +1,15 @@
+{
+  "name": "9days",
+  "built_at": "2026-12-12 04:16:34 +0800",
+  "source": "https://epg.136605.xyz/9days.xml.gz",
+  "channels": 612,
+  "renamed": 612,
+  "programmes_kept": 135442,
+  "programmes_dropped": 8863,
+  "ad_titles": 6296,
+  "tiny_slots": 2567,
+  "bad_refs": 0,
+  "elapsed_sec": 1.57,
+  "sha256": "13b2ba2d990f7f0d4613bd493fef42d1f4168f2aababa3cd9dcee4bf3ccc4ca1",
+  "gz_bytes": 1417146
+}

@@ -1,0 +1,15 @@
+{
+  "name": "1day",
+  "built_at": "2026-12-12 04:16:31 +0800",
+  "source": "https://epg.136605.xyz/1day.xml.gz",
+  "channels": 610,
+  "renamed": 610,
+  "programmes_kept": 20556,
+  "programmes_dropped": 1535,
+  "ad_titles": 986,
+  "tiny_slots": 549,
+  "bad_refs": 0,
+  "elapsed_sec": 0.26,
+  "sha256": "bf4cf8a49a6c9a2fa4ee6758199e7ad851fca32275fc7fc5e0835312fd160310",
+  "gz_bytes": 291673
+}
